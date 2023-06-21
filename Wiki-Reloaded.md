@@ -1,0 +1,3 @@
+## **Project Wiki Relocated to [Future Insight](https://future-insight.blog)**
+
+The wiki for this project has been moved to a new location. You can now find it at [Future Insight](https://future-insight.blog). This updated platform provides all the information and resources previously available on the project's wiki. Feel free to explore the new site to access valuable insights and knowledge related to the project.
